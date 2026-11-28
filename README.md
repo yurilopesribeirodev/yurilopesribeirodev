@@ -1,12 +1,11 @@
 
-# 👋 Olá, eu sou [Seu Nome]!
+# 👋 Olá, eu sou Yuri!
 
-💻 Desenvolvedor(a) em formação | 🚀 Apaixonado(a) por tecnologia
+💻 Desenvolvedor(a) em formação
 
 - 🌱 Atualmente estou aprendendo programação e desenvolvimento de software.
 - 💡 Tenho interesse em criar projetos e resolver problemas através da tecnologia.
 - 🎯 Meu objetivo é evoluir minhas habilidades e desenvolver projetos cada vez melhores.
-- 📫 Entre em contato: [seu-email@email.com]
 
 ---
 
